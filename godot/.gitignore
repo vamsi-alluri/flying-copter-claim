@@ -1,0 +1,18 @@
+# .NET / Godot build outputs
+bin/
+obj/
+.godot/
+*.godot
+
+# Godot mono build artifacts
+.mono/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+
+# OS
+.DS_Store
+Thumbs.db

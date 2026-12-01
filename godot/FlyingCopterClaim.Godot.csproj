@@ -1,0 +1,21 @@
+<Project Sdk="Godot.NET.Sdk/4.3.0">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>FlyingCopterClaim.Godot</RootNamespace>
+  </PropertyGroup>
+
+  <!--
+    The game rules are NOT copied here. This references the same Core
+    project the console version uses, so the rules stay in one place:
+    ../src/FlyingCopterClaim.Core/
+    (Board, Game, Level, Enemy, Copter, Trail, Tile, Position, Direction.)
+    If the reference ever breaks, the fallback is to copy the Core .cs
+    files into this project — see README.md.
+  -->
+  <ItemGroup>
+    <ProjectReference Include="../src/FlyingCopterClaim.Core/FlyingCopterClaim.Core.csproj" />
+  </ItemGroup>
+</Project>
